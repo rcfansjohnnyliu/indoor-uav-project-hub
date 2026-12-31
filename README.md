@@ -1,4 +1,4 @@
-# Indoor UAV 研发进度中心
+# <a href="https://rcfansjohnnyliu.github.io/"><img src=".github/04c.png" width="34" height="34" alt="Zheng Liu" align="center"></a> Indoor UAV 研发进度中心
 
 本库为**公开进度总览**。2026-10-09 已通过 GitHub 核实：此前“私有资料库”的说明不准确；完整内部记录保存在私有协调仓库。
 
